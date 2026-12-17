@@ -63,6 +63,7 @@ indexexchange.com,216408,RESELLER,50b1c356f2c5c8fc
 
 
 ##Liftoff
+liftoff.ai, 67797c2daeb0a9001107c535, DIRECT, c107d686becd2d77
 vungle.com,67797c2daeb0a9001107c535,DIRECT,c107d686becd2d77
 33across.com,001Pg0000197KcKIAU,RESELLER,bbea06d9c4d2853c
 contextweb.com,562852,RESELLER,89ff185a4c4e857c
